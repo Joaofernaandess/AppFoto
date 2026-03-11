@@ -1,0 +1,15 @@
+C:\Users\jf030\OneDrive\Área de Trabalho\aprendizado C#\projeto fotos de jogador\VendasFotoFC\bin\Debug\net10.0\VendasFotoFC.exe
+C:\Users\jf030\OneDrive\Área de Trabalho\aprendizado C#\projeto fotos de jogador\VendasFotoFC\bin\Debug\net10.0\VendasFotoFC.deps.json
+C:\Users\jf030\OneDrive\Área de Trabalho\aprendizado C#\projeto fotos de jogador\VendasFotoFC\bin\Debug\net10.0\VendasFotoFC.runtimeconfig.json
+C:\Users\jf030\OneDrive\Área de Trabalho\aprendizado C#\projeto fotos de jogador\VendasFotoFC\bin\Debug\net10.0\VendasFotoFC.dll
+C:\Users\jf030\OneDrive\Área de Trabalho\aprendizado C#\projeto fotos de jogador\VendasFotoFC\bin\Debug\net10.0\VendasFotoFC.pdb
+C:\Users\jf030\OneDrive\Área de Trabalho\aprendizado C#\projeto fotos de jogador\VendasFotoFC\obj\Debug\net10.0\VendasFotoFC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jf030\OneDrive\Área de Trabalho\aprendizado C#\projeto fotos de jogador\VendasFotoFC\obj\Debug\net10.0\VendasFotoFC.AssemblyInfoInputs.cache
+C:\Users\jf030\OneDrive\Área de Trabalho\aprendizado C#\projeto fotos de jogador\VendasFotoFC\obj\Debug\net10.0\VendasFotoFC.AssemblyInfo.cs
+C:\Users\jf030\OneDrive\Área de Trabalho\aprendizado C#\projeto fotos de jogador\VendasFotoFC\obj\Debug\net10.0\VendasFotoFC.csproj.CoreCompileInputs.cache
+C:\Users\jf030\OneDrive\Área de Trabalho\aprendizado C#\projeto fotos de jogador\VendasFotoFC\obj\Debug\net10.0\VendasFotoFC.sourcelink.json
+C:\Users\jf030\OneDrive\Área de Trabalho\aprendizado C#\projeto fotos de jogador\VendasFotoFC\obj\Debug\net10.0\VendasFotoFC.dll
+C:\Users\jf030\OneDrive\Área de Trabalho\aprendizado C#\projeto fotos de jogador\VendasFotoFC\obj\Debug\net10.0\refint\VendasFotoFC.dll
+C:\Users\jf030\OneDrive\Área de Trabalho\aprendizado C#\projeto fotos de jogador\VendasFotoFC\obj\Debug\net10.0\VendasFotoFC.pdb
+C:\Users\jf030\OneDrive\Área de Trabalho\aprendizado C#\projeto fotos de jogador\VendasFotoFC\obj\Debug\net10.0\VendasFotoFC.genruntimeconfig.cache
+C:\Users\jf030\OneDrive\Área de Trabalho\aprendizado C#\projeto fotos de jogador\VendasFotoFC\obj\Debug\net10.0\ref\VendasFotoFC.dll
