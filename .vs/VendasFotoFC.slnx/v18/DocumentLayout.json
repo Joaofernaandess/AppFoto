@@ -3,16 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\Services\\FotoService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\FotoService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\Models\\Foto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Foto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\Repositories\\FotoRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repositories\\FotoRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\teste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:teste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\Models\\Jogador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Jogador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\Models\\Foto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Foto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,8 +34,34 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FotoService.cs",
+              "DocumentMoniker": "C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\Services\\FotoService.cs",
+              "RelativeDocumentMoniker": "Services\\FotoService.cs",
+              "ToolTip": "C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\Services\\FotoService.cs",
+              "RelativeToolTip": "Services\\FotoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T19:41:57.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "teste.cs",
+              "DocumentMoniker": "C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\teste.cs",
+              "RelativeDocumentMoniker": "teste.cs",
+              "ToolTip": "C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\teste.cs",
+              "RelativeToolTip": "teste.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T18:46:18.02Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
@@ -34,20 +72,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
+              "Title": "FotoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\Repositories\\FotoRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\FotoRepository.cs",
+              "ToolTip": "C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\Repositories\\FotoRepository.cs",
+              "RelativeToolTip": "Repositories\\FotoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T18:21:21.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAQwA4AAAA8AAAAAAAAAA==",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwBAAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-11T20:16:21.609Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Jogador.cs",
               "DocumentMoniker": "C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\Models\\Jogador.cs",
               "RelativeDocumentMoniker": "Models\\Jogador.cs",
@@ -60,13 +111,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Foto.cs",
               "DocumentMoniker": "C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\Models\\Foto.cs",
               "RelativeDocumentMoniker": "Models\\Foto.cs",
               "ToolTip": "C:\\Users\\jf030\\OneDrive\\\u00C1rea de Trabalho\\aprendizado C#\\projeto fotos de jogador\\VendasFotoFC\\Models\\Foto.cs",
               "RelativeToolTip": "Models\\Foto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAGAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-11T19:44:43.817Z",
               "EditorCaption": ""

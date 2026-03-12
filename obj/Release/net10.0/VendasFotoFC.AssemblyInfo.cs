@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VendasFotoFC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5556f61c981c20469f5e547e2c278689547e5ae0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5314aefd37e24dbc95b61012c98c388c1597e920")]
 [assembly: System.Reflection.AssemblyProductAttribute("VendasFotoFC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VendasFotoFC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

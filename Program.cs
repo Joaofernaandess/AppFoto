@@ -8,8 +8,10 @@ Ronaldinho.Email = "bruxo@gmail.com";
 
 Foto Fotoamistoso = new Foto();
 Fotoamistoso.JogadorId = 1;
-Fotoamistoso.Valor = 25.20;
+Fotoamistoso.Valor = 25.20m;
 Fotoamistoso.Jogo = "amigos ronaldinho x amigos do penta";
 
 Console.WriteLine("---FOTOS JOGO---");
 Console.WriteLine("Jogador cadastrado: " + Ronaldinho.Nome);
+Console.WriteLine("jogo: " + Fotoamistoso.Jogo);
+Console.WriteLine("valor da foto: R$" + Fotoamistoso.Valor);
